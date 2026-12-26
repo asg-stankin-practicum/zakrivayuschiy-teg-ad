@@ -11,6 +11,106 @@
 */
 
 .page {
-  min-inline-size: 320px;
-  min-block-size: 100dvb;
+	min-inline-size: 320px;
+	min-block-size: 100dvb;
+	font-family: 'Inter', sans-serif;
+	font-variation-settings: "wght" var(--main-weight);
+	background: var(--background-gradient);
+	background-size: cover;
+	background-attachment: fixed;
+	font-size: 18px;
+}
+
+.main-content {
+	width: clamp(375px, 100%, 700px);
+	margin: 0 auto;
+}
+
+.header {
+	margin-top: 100px;
+	margin-bottom: 100px;
+	padding: clamp(128px, 128px, 130px) 0;
+	border: 2px solid black;
+	background-color: white;
+	text-align: center;
+	font-family: var(--accent-font);
+}
+
+.header__title {
+	font-size: clamp(3.0625rem, 2.7104rem + 1.5023vw, 4.0625rem);
+}
+
+.header__sub-title {
+	font-size: clamp(0.875rem, 0.6989rem + 0.7512vw, 1.375rem);
+	margin-top: 20px;
+}
+
+.post {
+	background-color: var(--background-color);
+	border: 2px solid var(--main-color);
+}
+
+.post__title {
+	font-variation-settings: "wght" var(--title--weight);
+}
+
+.post__image {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	border: 2px 0 solid black;
+}
+
+.post__content-box {
+	margin: 25px;
+}
+
+.post__buttons {
+	margin:25px;
+	display: flex;
+	align-items: center;
+	justify-content: end;
+	gap: 12px;
+}
+
+.like-button {
+	font-family: var(--accent-font);
+	font-size: 14px;
+	width: 130px;
+	height: 38px;
+	border: 2px solid var(--main-color);
+	background-color: var(--background-color);
+}
+
+.like-icon {
+	margin-top: 4px;
+}
+
+.post__image-wrapper {
+	position: relative;
+}
+
+.post__label {
+	font-family: var(--accent-font);
+	font-size: 14px;
+	position: absolute;
+	top: 25px;
+	right: clamp(0.8125rem, 0.5484rem + 1.1268vw, 1.5625rem);
+	opacity: 50%;
+	mix-blend-mode: hard-light;
+	text-shadow:
+		1px 1px var(--outline-color),
+		-1px -1px var(--outline-color),
+		-1px 1px var(--outline-color),
+		1px -1px var(--outline-color);
+}
+
+@supports (-webkit-text-stroke: 1px var(--outline-color)) or (text-stroke: 1px var(--outline-color)) {
+
+	.post__label {
+		text-shadow: none;
+		-webkit-text-stroke: 1px var(--outline-color);
+		text-stroke: 1px var(--outline-color);
+	}
+
 }
