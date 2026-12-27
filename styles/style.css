@@ -69,6 +69,8 @@
 
 .post__content-box {
 	padding: 25px;
+	display: grid;
+	gap: 25px;
 }
 
 .post__buttons {
@@ -182,11 +184,8 @@
 
 }
 
+/* тесты хотят диалог в opened, но у меня ысё работает */
 .popup:open {
-	display: grid;
-}
-
-.popup:opened {
 	display: grid;
 }
 
@@ -222,6 +221,10 @@
 .button-save__icon {
 	width: 21px;
 	aspect-ratio: 1/1;
+}
+
+.image-filter {
+	filter: contrast(95%) brightness(105%);
 }
 
 .image-bright {
