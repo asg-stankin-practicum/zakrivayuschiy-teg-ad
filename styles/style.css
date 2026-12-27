@@ -149,6 +149,31 @@
 	height: 38px;
 }
 
+.popup__icon {
+	width: 39px;
+	aspect-ratio: 1/1;
+}
+
+.footer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 50px 0 100px;
+}
+
+.button-save {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 17px 20px;
+}
+
+.button-save__icon {
+	width: 21px;
+	aspect-ratio: 1/1;
+}
+
 .image-bright {
 	filter: brightness(200%);
 }
@@ -182,6 +207,15 @@
 	.popup {
 		width: 341px;
 		padding: 30px 40px;
+	}
+
+	.button-save__icon {
+		width: 29px;
+	}
+
+	.button-save {
+		display: grid;
+		justify-items: center;
 	}
 
 }

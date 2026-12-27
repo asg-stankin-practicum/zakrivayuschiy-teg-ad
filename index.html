@@ -17,7 +17,7 @@
 <body class="page">
 
 	<dialog id="dialog-id" class="popup">
-		<svg width="39" height="39" fill="none" viewBox="0 0 39 39">
+		<svg class="popup__icon">
 			<use href="./svg/floppy.svg#floppy" />
 		</svg>
 			<p class="popup-text">Вставьте дискету, чтобы продолжить</p>
@@ -253,6 +253,15 @@
 		</article>
 		
 	</main>
+
+	<footer class="footer main-content">
+		<button class="button button-save">
+			<svg class="button-save__icon">
+				<use href="./svg/floppy.svg#floppy" />
+			</svg>
+			<span>Сохранить на память</span>
+		</button>
+	</footer>
 
 	<script>window['dialog-id'].showModal()</script>
 	<script src="./scripts/like.js"></script>
