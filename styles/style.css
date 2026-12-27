@@ -46,6 +46,11 @@
 	margin-top: 20px;
 }
 
+.main {
+	display: grid;
+	gap: 52px;
+}
+
 .post {
 	background-color: var(--background-color);
 	border: 2px solid var(--main-color);
