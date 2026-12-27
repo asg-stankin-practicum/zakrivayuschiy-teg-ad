@@ -22,7 +22,8 @@
 }
 
 .main-content {
-	width: clamp(375px, 100%, 700px);
+	width: 700px;
+	max-width: 100%;
 	margin: 0 auto;
 }
 
@@ -73,13 +74,18 @@
 	gap: 12px;
 }
 
-.like-button {
+.button {
 	font-family: var(--accent-font);
 	font-size: 14px;
-	width: 130px;
-	height: 38px;
 	border: 2px solid var(--main-color);
 	background-color: var(--background-color);
+	line-height: 1em;
+	padding: 0;
+}
+
+.like-button {
+	width: 130px;
+	height: 38px;
 }
 
 .like-icon {
@@ -103,6 +109,45 @@
 		-1px -1px var(--outline-color),
 		-1px 1px var(--outline-color),
 		1px -1px var(--outline-color);
+}
+
+.popup {
+	padding: 30px;
+	width: 353px;
+
+	border: 2px solid var(--main-color);
+	font-family: var(--accent-font);
+	font-size: 14px;
+
+	display: none;
+	align-items: center;
+	grid-template-columns: min-content 1fr;
+	grid-template-rows: 63px 38px;
+	row-gap: 30px;
+	column-gap: 20px;
+
+}
+
+.popup:open {
+	display: grid;
+}
+
+.popup::backdrop {
+	background-color: rgba(0 0 0 / 0.75);
+}
+
+.popup__button {
+	grid-column: span 2;
+	height: 38px;
+}
+
+@media (width <= 376px) {
+	
+	.popup {
+		width: 341px;
+		padding: 30px 40px;
+	}
+
 }
 
 @supports (-webkit-text-stroke: 1px var(--outline-color)) or (text-stroke: 1px var(--outline-color)) {

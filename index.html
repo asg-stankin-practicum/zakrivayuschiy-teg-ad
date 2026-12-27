@@ -16,7 +16,28 @@
 </head>
 <body class="page">
 
+	<dialog id="dialog-id" class="popup">
+		<svg width="39" height="39" fill="none" viewBox="0 0 39 39">
+			<use href="./svg/floppy.svg#floppy" />
+		</svg>
+			<p class="popup-text">Вставьте дискету, чтобы продолжить</p>
+			<button
+				class="button popup__button"
+				type="button" 
+				onclick="window['dialog-id'].close()" 
+				>OK</button>
+	</dialog>
+
 	<header class="header main-content">
+
+		<!-- <button 
+			type="button" 
+			onclick="window['dialog-id'].showModal()" 
+			aria-controls="dialog-id"
+		>
+			Открыть окно
+		</button>  -->
+
 		<p class="header__title">&lt;/HTML&gt;</p>
 		<h1 class="header__sub-title">закрывающий тег</h1>
 	</header>
@@ -39,7 +60,7 @@
 
 			<div class="post__buttons">
 				<img class="like-icon" src="./svg/heart-idle.svg" />
-				<button class="like-button">
+				<button class="button like-button">
 					<span class="button__text">
 						Like
 					</span>
@@ -49,6 +70,7 @@
 		</article>
 	</main>
 
+	<script>window['dialog-id'].showModal()</script>
 	<script src="./scripts/like.js"></script>
 
 </body>
