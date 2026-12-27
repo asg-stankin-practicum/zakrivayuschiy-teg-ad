@@ -61,14 +61,14 @@
 }
 
 .post__image {
+	display: block;
 	width: 100%;
-	aspect-ratio: 1 / 1;
 	object-fit: cover;
-	border: 2px 0 solid black;
+	aspect-ratio: 1 / 1;
 }
 
 .post__content-box {
-	margin: 25px;
+	padding: 25px;
 }
 
 .post__buttons {
@@ -99,6 +99,8 @@
 
 .post__image-wrapper {
 	position: relative;
+	border: 0 solid var(--main-color);
+	border-width: 2px 0;
 }
 
 .post__label {
@@ -114,6 +116,7 @@
 		-1px -1px var(--outline-color),
 		-1px 1px var(--outline-color),
 		1px -1px var(--outline-color);
+	z-index: 1;
 }
 
 .popup {
@@ -144,6 +147,34 @@
 .popup__button {
 	grid-column: span 2;
 	height: 38px;
+}
+
+.image-bright {
+	filter: brightness(200%);
+}
+
+.image-contrast {
+	filter: contrast(200%);
+}
+
+.image-blur {
+	filter: invert(1);
+}
+
+.image-transparrent {
+	filter: hue-rotate(-90deg);
+}
+
+.image-grayscale {
+	filter: grayscale(1);
+}
+
+.image-saturate {
+	filter: saturate(200%);
+}
+
+.image-hue {
+	filter: sepia(1) contrast(2) brightness(200%);
 }
 
 @media (width <= 376px) {
