@@ -25,19 +25,10 @@
 				class="button popup__button"
 				type="button" 
 				onclick="window['dialog-id'].close()" 
-				>OK</button>
+				><span>OK</span></button>
 	</dialog>
 
 	<header class="header main-content">
-
-		<!-- <button 
-			type="button" 
-			onclick="window['dialog-id'].showModal()" 
-			aria-controls="dialog-id"
-		>
-			Открыть окно
-		</button>  -->
-
 		<p class="header__title">&lt;/HTML&gt;</p>
 		<h1 class="header__sub-title">закрывающий тег</h1>
 	</header>
@@ -60,7 +51,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -86,7 +84,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -112,7 +117,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -138,7 +150,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -164,7 +183,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -190,7 +216,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -216,7 +249,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -242,7 +282,14 @@
 			</div>
 
 			<div class="post__buttons">
-				<img class="like-icon" src="./svg/heart-idle.svg" />
+				<button class="card__icon-button">
+					<svg class="like-icon" viewBox="0 0 39 36">
+						<use href="./svg/heart.svg#contour"></use>
+						<use href="./svg/heart.svg#main-body"></use>
+						<use href="./svg/heart.svg#core"></use>
+						<use class="sparks" href="./svg/heart.svg#sparks"></use>
+					</svg>
+				</button>
 				<button class="button like-button">
 					<span class="button__text">
 						Like
@@ -255,7 +302,9 @@
 	</main>
 
 	<footer class="footer main-content">
-		<button class="button button-save">
+		<button class="button button-save"
+			onclick="window['dialog-id'].showModal()" 
+		>
 			<svg class="button-save__icon">
 				<use href="./svg/floppy.svg#floppy" />
 			</svg>
@@ -263,7 +312,6 @@
 		</button>
 	</footer>
 
-	<script>window['dialog-id'].showModal()</script>
 	<script src="./scripts/like.js"></script>
 
 </body>
